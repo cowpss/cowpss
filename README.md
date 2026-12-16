@@ -1,9 +1,19 @@
+# Noriyuki Yamashita
+
 Freelance Web Developer based in Japan.
 
-Specializing in:
+## Skills
+
 - WordPress Development & Customization
 - PHP Plugin Development
-- Web Automation & Data Integration
+- Web Automation
 - API Integration
+- SEO & Website Optimization
 
-Building practical tools to streamline web operations and improve business efficiency.
+## Projects
+
+I develop practical WordPress tools and web solutions to streamline business operations and improve efficiency.
+
+## Portfolio
+
+https://yp-works.com
